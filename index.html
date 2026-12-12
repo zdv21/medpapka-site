@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>МедПапка - запуск 3 февраля 2027 | medpapka.com</title>
-  <meta name="description" content="Здоровье в порядке, спасибо МедПапке! Порядок в медицинских документах и здоровье всей семьи. Старт первой версии - 3 февраля 2027 года." />
+  <meta name="description" content="Создаём мир, где медицина понятна всем, забота о себе - это увлекательная игра, а здоровье нас и наших близких - под вниманием неравнодушных врачей. МедПапка - старт 3 февраля 2027." />
   <meta name="theme-color" content="#FFFFFF" />
 
   <!-- Open Graph для красивого превью в Telegram, ВКонтакте и MAX -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://medpapka.com/" />
   <meta property="og:title" content="МедПапка - старт 3 февраля 2027" />
-  <meta property="og:description" content="Здоровье в порядке, спасибо МедПапке! Подпишись на наши соцсети, чтобы первым получить доступ к сервису." />
+  <meta property="og:description" content="Два режима в одном приложении: порядок в медицинских документах семьи и игровая механика привычек на базе нейробиологии. Здоровье в порядке, спасибо МедПапке!" />
   <meta property="og:image" content="https://medpapka.com/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -72,7 +72,7 @@
       align-items: center;
       justify-content: center;
       min-height: 100svh;
-      padding: 28px 18px 24px;
+      padding: 20px 18px 16px;
       position: relative;
       overflow-x: hidden;
     }
@@ -91,14 +91,14 @@
       position: relative;
       z-index: 1;
       width: 100%;
-      max-width: 680px;
+      max-width: 740px;
       background: var(--card-bg);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
       border: 1.5px solid var(--card-border);
       border-radius: 34px;
       box-shadow: var(--shadow-main);
-      padding: 44px 40px 36px;
+      padding: 28px 36px 24px;
       text-align: center;
     }
 
@@ -144,23 +144,51 @@
       font-size: clamp(21px, 6.1vw, 34px);
       line-height: 1.12;
       color: #000000;
-      margin-bottom: 24px;
+      margin-bottom: 16px;
       white-space: nowrap;
+    }
+
+    /* Mission Statement */
+    .mission-box {
+      max-width: 550px;
+      margin: 0 auto 14px;
+      padding: 11px 22px 13px;
+      border-radius: 20px;
+      background: linear-gradient(180deg, rgba(248, 250, 252, 0.90) 0%, rgba(255, 241, 242, 0.45) 100%);
+      border: 1px solid rgba(15, 23, 42, 0.065);
+    }
+
+    .mission-kicker {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--coral);
+      margin-bottom: 4px;
+    }
+
+    .mission-text {
+      font-size: 16px;
+      font-weight: 600;
+      line-height: 1.44;
+      letter-spacing: -0.01em;
+      color: #1E293B;
+      text-wrap: balance;
     }
 
     .date-pill {
       display: inline-flex;
       align-items: center;
       gap: 9px;
-      padding: 8px 18px;
+      padding: 7px 18px;
       border-radius: 999px;
       background: #FFF1F2;
       border: 1.5px solid rgba(225, 29, 72, 0.22);
       color: #BE123C;
-      font-size: 14.5px;
+      font-size: 14px;
       font-weight: 700;
       letter-spacing: -0.005em;
-      margin-bottom: 22px;
+      margin-bottom: 14px;
     }
 
     .live-dot {
@@ -183,14 +211,14 @@
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 12px;
-      margin-bottom: 34px;
+      margin-bottom: 18px;
     }
 
     .timer-cell {
       background: #FFFFFF;
       border: 1.5px solid rgba(15, 23, 42, 0.08);
       border-radius: 22px;
-      padding: 18px 10px 15px;
+      padding: 15px 10px 13px;
       box-shadow: 0 8px 24px -12px rgba(15, 23, 42, 0.12);
     }
 
@@ -216,24 +244,326 @@
       color: var(--ink-muted);
     }
 
-    /* Subscribe CTA + Pure Icons */
-    .cta-box {
-      padding-top: 26px;
+    /* Progress Bar: Where We Are Now */
+    .progress-box {
+      padding: 18px 0 20px;
       border-top: 1px solid rgba(15, 23, 42, 0.08);
+      text-align: left;
     }
 
-    .cta-heading {
-      font-size: 22px;
+    .progress-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .progress-kicker {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--coral);
+    }
+
+    .progress-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: #FFF1F2;
+      border: 1px solid rgba(225, 29, 72, 0.22);
+      color: #BE123C;
+      font-size: 12px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 9px;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.07);
+      overflow: hidden;
+      margin-bottom: 14px;
+      position: relative;
+    }
+
+    .progress-fill {
+      width: 50%;
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #FB7185 0%, #E11D48 65%, #BE123C 100%);
+      box-shadow: 0 0 14px rgba(225, 29, 72, 0.42);
+      position: relative;
+    }
+
+    .progress-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .step-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 10px 11px;
+      border-radius: 15px;
+      background: rgba(248, 250, 252, 0.85);
+      border: 1px solid rgba(15, 23, 42, 0.065);
+      min-width: 0;
+    }
+
+    .step-item.is-done {
+      background: #FFFFFF;
+      border-color: rgba(16, 185, 129, 0.22);
+    }
+
+    .step-item.is-active {
+      background: linear-gradient(150deg, #FFFFFF 0%, #FFF1F2 100%);
+      border-color: rgba(225, 29, 72, 0.32);
+      box-shadow: 0 8px 20px -12px rgba(225, 29, 72, 0.35);
+    }
+
+    .step-item.is-todo {
+      opacity: 0.72;
+    }
+
+    .step-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-item.is-done .step-dot {
+      background: #10B981;
+      color: #FFFFFF;
+    }
+
+    .step-item.is-active .step-dot {
+      background: #FFF1F2;
+      border: 1.5px solid rgba(225, 29, 72, 0.35);
+    }
+
+    .step-item.is-todo .step-dot {
+      background: #FFFFFF;
+      border: 1.5px solid rgba(15, 23, 42, 0.16);
+      color: #94A3B8;
+      font-size: 10px;
+      font-weight: 700;
+    }
+
+    .step-body {
+      min-width: 0;
+    }
+
+    .step-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .step-sub {
+      font-size: 11px;
+      line-height: 1.32;
+      color: var(--ink-muted);
+    }
+
+    .step-item.is-active .step-sub {
+      color: #BE123C;
+      font-weight: 600;
+    }
+
+    /* Spoiler Section: Two Modes Inside */
+    .spoiler-box {
+      padding: 18px 0 20px;
+      border-top: 1px solid rgba(15, 23, 42, 0.08);
+      text-align: left;
+    }
+
+    .spoiler-head {
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    .spoiler-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--coral);
+      margin-bottom: 4px;
+    }
+
+    .spoiler-title {
+      font-size: 20px;
       font-weight: 800;
       letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+
+    .spoiler-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .mode-card {
+      display: flex;
+      flex-direction: column;
+      background: #FFFFFF;
+      border: 1.5px solid rgba(15, 23, 42, 0.08);
+      border-radius: 22px;
+      padding: 16px 16px 14px;
+      box-shadow: 0 10px 26px -14px rgba(15, 23, 42, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .mode-card.mode-game {
+      background: linear-gradient(160deg, #FFFFFF 0%, #FFF5F7 55%, #F5F3FF 100%);
+      border-color: rgba(225, 29, 72, 0.20);
+    }
+
+    .mode-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .mode-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .mode-icon.folder-ic {
+      background: #FFF1F2;
+      color: var(--coral);
+      border: 1px solid rgba(225, 29, 72, 0.14);
+    }
+
+    .mode-icon.game-ic {
+      background: linear-gradient(140deg, #FB7185 0%, #E11D48 58%, #7C3AED 100%);
+      color: #FFFFFF;
+      box-shadow: 0 8px 18px -6px rgba(225, 29, 72, 0.45);
+    }
+
+    .mode-pill {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: -0.005em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .mode-pill.pill-folder {
+      background: rgba(15, 23, 42, 0.055);
+      color: #334155;
+    }
+
+    .mode-pill.pill-game {
+      background: rgba(225, 29, 72, 0.11);
+      color: #BE123C;
+    }
+
+    .mode-name {
+      font-size: 16.5px;
+      font-weight: 800;
+      letter-spacing: -0.015em;
       color: var(--ink);
       margin-bottom: 6px;
     }
 
+    .mode-desc {
+      font-size: 13.5px;
+      line-height: 1.48;
+      color: #334155;
+      margin-bottom: 12px;
+      flex: 1;
+    }
+
+    .mode-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .mode-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 10.5px;
+      font-weight: 600;
+      color: #475569;
+      background: rgba(15, 23, 42, 0.045);
+      border: 1px solid rgba(15, 23, 42, 0.06);
+      padding: 3.5px 7.5px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .mode-card.mode-game .mode-chip {
+      background: rgba(255, 255, 255, 0.82);
+      border-color: rgba(225, 29, 72, 0.14);
+      color: #334155;
+    }
+
+    .lives-dots {
+      display: inline-flex;
+      align-items: center;
+      gap: 2px;
+      color: var(--coral);
+    }
+
+    /* Subscribe CTA + Pure Icons */
+    .cta-box {
+      padding-top: 16px;
+      border-top: 1px solid rgba(15, 23, 42, 0.08);
+    }
+
+    .cta-heading {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .cta-desc {
+      max-width: 560px;
+      margin: 0 auto 10px;
+      font-size: 14.5px;
+      line-height: 1.5;
+      color: #334155;
+      text-wrap: balance;
+    }
+
     .cta-sub {
-      font-size: 15px;
+      font-size: 13.5px;
+      font-weight: 600;
       color: var(--ink-muted);
-      margin-bottom: 22px;
+      margin-bottom: 16px;
     }
 
     .social-row {
@@ -307,7 +637,7 @@
 
     /* Founder compact links */
     .founder-row {
-      margin-top: 24px;
+      margin-top: 16px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -341,10 +671,10 @@
       position: relative;
       z-index: 1;
       max-width: 660px;
-      margin-top: 20px;
+      margin-top: 12px;
       text-align: center;
       font-size: 12px;
-      line-height: 1.5;
+      line-height: 1.45;
       color: #64748B;
       padding: 0 8px;
     }
@@ -356,10 +686,10 @@
     /* Mobile Adaptation */
     @media (max-width: 560px) {
       body {
-        padding: 18px 14px 20px;
+        padding: 16px 14px 18px;
       }
       .shell {
-        padding: 30px 20px 26px;
+        padding: 24px 18px 22px;
         border-radius: 26px;
       }
       .logo-tile {
@@ -372,16 +702,29 @@
       }
       .slogan {
         font-size: clamp(18px, 5.1vw, 22.5px);
-        margin-bottom: 18px;
+        margin-bottom: 14px;
+      }
+      .mission-box {
+        padding: 11px 14px 12px;
+        border-radius: 16px;
+        margin-bottom: 14px;
+      }
+      .mission-kicker {
+        font-size: 10px;
+        margin-bottom: 4px;
+      }
+      .mission-text {
+        font-size: 14px;
+        line-height: 1.42;
       }
       .date-pill {
         font-size: 13px;
         padding: 7px 14px;
-        margin-bottom: 18px;
+        margin-bottom: 14px;
       }
       .timer-grid {
         gap: 8px;
-        margin-bottom: 26px;
+        margin-bottom: 20px;
       }
       .timer-cell {
         padding: 14px 6px 12px;
@@ -394,12 +737,57 @@
         font-size: 10.5px;
         margin-top: 6px;
       }
+      .progress-box {
+        padding: 15px 0 17px;
+      }
+      .progress-top {
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .progress-steps {
+        grid-template-columns: 1fr;
+        gap: 7px;
+      }
+      .step-item {
+        padding: 9px 11px;
+        border-radius: 14px;
+      }
+      .spoiler-box {
+        padding: 16px 0 18px;
+      }
+      .spoiler-title {
+        font-size: 17.5px;
+        line-height: 1.25;
+      }
+      .spoiler-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .mode-card {
+        padding: 15px 14px 13px;
+        border-radius: 18px;
+      }
+      .mode-name {
+        font-size: 15.5px;
+      }
+      .mode-desc {
+        font-size: 13px;
+      }
+      .cta-box {
+        padding-top: 18px;
+      }
       .cta-heading {
-        font-size: 19px;
+        font-size: 18px;
+        line-height: 1.25;
+      }
+      .cta-desc {
+        font-size: 13.5px;
+        line-height: 1.46;
+        margin-bottom: 8px;
       }
       .cta-sub {
-        font-size: 13.5px;
-        margin-bottom: 16px;
+        font-size: 12.5px;
+        margin-bottom: 14px;
       }
       .social-row {
         display: grid;
@@ -418,6 +806,9 @@
       }
       .social-name {
         font-size: 13px;
+      }
+      .founder-row {
+        margin-top: 16px;
       }
       .founder-row span:first-child {
         width: 100%;
@@ -449,6 +840,11 @@
 
     <div class="slogan">Здоровье в порядке, спасибо МедПапке!</div>
 
+    <div class="mission-box" aria-label="Миссия МедПапки">
+      <div class="mission-kicker">Наша миссия</div>
+      <p class="mission-text">Создаём мир, где медицина понятна всем, забота о&nbsp;себе&nbsp;- это увлекательная игра, а&nbsp;здоровье нас и&nbsp;наших близких&nbsp;- под&nbsp;вниманием неравнодушных врачей</p>
+    </div>
+
     <div class="date-pill" id="launchBadge">
       <span class="live-dot" aria-hidden="true"></span>
       <span>Старт первой версии · 3 февраля 2027</span>
@@ -473,9 +869,140 @@
       </div>
     </section>
 
-    <section class="cta-box" aria-label="Социальные сети МедПапки">
-      <h2 class="cta-heading">Подпишись на «МедПапку»</h2>
-      <p class="cta-sub">Чтобы первым получить доступ в день запуска</p>
+    <section class="progress-box" aria-label="Этап разработки МедПапки">
+      <div class="progress-top">
+        <div class="progress-kicker">На каком мы этапе</div>
+        <div class="progress-badge">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>50% · Этап 4 из 6</span>
+        </div>
+      </div>
+
+      <div class="progress-track" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Готовность к запуску 50 процентов">
+        <div class="progress-fill"></div>
+      </div>
+
+      <div class="progress-steps">
+        <div class="step-item is-done">
+          <span class="step-dot" aria-hidden="true">
+            <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4L6.4 11.6L12.8 4.8"/></svg>
+          </span>
+          <div class="step-body">
+            <div class="step-title">Разработали идею</div>
+            <div class="step-sub">Режимы «Папка» и «Игра»</div>
+          </div>
+        </div>
+
+        <div class="step-item is-done">
+          <span class="step-dot" aria-hidden="true">
+            <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4L6.4 11.6L12.8 4.8"/></svg>
+          </span>
+          <div class="step-body">
+            <div class="step-title">Бренд и домены</div>
+            <div class="step-sub">Стиль, лого и medpapka.com</div>
+          </div>
+        </div>
+
+        <div class="step-item is-done">
+          <span class="step-dot" aria-hidden="true">
+            <svg width="11" height="11" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 8.4L6.4 11.6L12.8 4.8"/></svg>
+          </span>
+          <div class="step-body">
+            <div class="step-title">Заявка на товарный знак</div>
+            <div class="step-sub">Приоритет в Роспатенте</div>
+          </div>
+        </div>
+
+        <div class="step-item is-active">
+          <span class="step-dot" aria-hidden="true">
+            <span class="live-dot"></span>
+          </span>
+          <div class="step-body">
+            <div class="step-title">Сборка первой версии</div>
+            <div class="step-sub">Мы сейчас здесь</div>
+          </div>
+        </div>
+
+        <div class="step-item is-todo">
+          <span class="step-dot" aria-hidden="true">5</span>
+          <div class="step-body">
+            <div class="step-title">Закрытый тест</div>
+            <div class="step-sub">Январь 2027 · подписчикам</div>
+          </div>
+        </div>
+
+        <div class="step-item is-todo">
+          <span class="step-dot" aria-hidden="true">6</span>
+          <div class="step-body">
+            <div class="step-title">Старт «МедПапки»</div>
+            <div class="step-sub">3 февраля 2027</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="spoiler-box" aria-label="Спойлер: два режима внутри МедПапки">
+      <div class="spoiler-head">
+        <div class="spoiler-kicker">Спойлер · Что мы создаём</div>
+        <h2 class="spoiler-title">Два режима внутри одного приложения</h2>
+      </div>
+
+      <div class="spoiler-grid">
+        <!-- Режим 1: Папка -->
+        <article class="mode-card">
+          <div class="mode-top">
+            <span class="mode-icon folder-ic" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                <path d="M3 7.2C3 5.54 4.34 4.2 6 4.2H9.3C10.04 4.2 10.74 4.54 11.2 5.12L12.16 6.32C12.62 6.9 13.32 7.24 14.06 7.24H18C19.66 7.24 21 8.58 21 10.24V16.8C21 18.46 19.66 19.8 18 19.8H6C4.34 19.8 3 18.46 3 16.8V7.2Z" fill="#E11D48"/>
+                <path d="M12 16.4C12 16.4 8.25 14.1 8.25 11.45C8.25 10.18 9.22 9.22 10.42 9.22C11.15 9.22 11.73 9.61 12 10.19C12.27 9.61 12.85 9.22 13.58 9.22C14.78 9.22 15.75 10.18 15.75 11.45C15.75 14.1 12 16.4 12 16.4Z" fill="#FFFFFF"/>
+              </svg>
+            </span>
+            <span class="mode-pill pill-folder">Старт 3 февраля</span>
+          </div>
+          <h3 class="mode-name">Режим «Папка»</h3>
+          <p class="mode-desc">Все справки, анализы и&nbsp;лекарства семьи в&nbsp;одном месте: понятная динамика, сверка препаратов по&nbsp;официальным инструкциям, «Лист врача» на&nbsp;1&nbsp;страницу и&nbsp;навигатор льгот и&nbsp;МСЭ (комиссии по&nbsp;инвалидности).</p>
+          <div class="mode-chips">
+            <span class="mode-chip">Общая картина</span>
+            <span class="mode-chip">Документы врачей</span>
+            <span class="mode-chip">Льготы и&nbsp;МСЭ</span>
+          </div>
+        </article>
+
+        <!-- Режим 2: Игра -->
+        <article class="mode-card mode-game">
+          <div class="mode-top">
+            <span class="mode-icon game-ic" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M6.4 7.5H17.6C19.65 7.5 21.18 9.25 21.48 11.35L21.95 14.7C22.22 16.65 20.72 18.2 18.95 18.2C17.85 18.2 16.9 17.56 16.36 16.58L15.65 15.3C15.4 14.85 14.92 14.58 14.4 14.58H9.6C9.08 14.58 8.6 14.85 8.35 15.3L7.64 16.58C7.1 17.56 6.15 18.2 5.05 18.2C3.28 18.2 1.78 16.65 2.05 14.7L2.52 11.35C2.82 9.25 4.35 7.5 6.4 7.5Z" fill="#FFFFFF"/>
+                <path d="M7.6 10.1V13.3M6 11.7H9.2" stroke="#E11D48" stroke-width="1.8" stroke-linecap="round"/>
+                <circle cx="15.35" cy="12.35" r="1.05" fill="#7C3AED"/>
+                <circle cx="17.55" cy="10.85" r="1.05" fill="#E11D48"/>
+              </svg>
+            </span>
+            <span class="mode-pill pill-game">Спойлер · Новая механика</span>
+          </div>
+          <h3 class="mode-name">Режим «Игра»</h3>
+          <p class="mode-desc">Привычки для здоровья и&nbsp;интеллекта на&nbsp;базе нейробиологии: абсурдно малые шаги от&nbsp;15-30&nbsp;секунд в&nbsp;день (метод Kaizen), 3&nbsp;жизни, ударный режим, совместная игра с&nbsp;друзьями и&nbsp;знакомыми и&nbsp;взаимная поддержка.</p>
+          <div class="mode-chips">
+            <span class="mode-chip">От 15&nbsp;сек / день</span>
+            <span class="mode-chip">
+              <span class="lives-dots" aria-hidden="true">
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              </span>
+              3&nbsp;жизни
+            </span>
+            <span class="mode-chip">С друзьями и&nbsp;знакомыми</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cta-box" aria-label="Почему стоит подписаться на МедПапку">
+      <h2 class="cta-heading">Почему стоит подписаться на&nbsp;«МедПапку»</h2>
+      <p class="cta-desc">Рассказываем об&nbsp;интересных фактах из&nbsp;истории медицины и&nbsp;инновациях в&nbsp;лечении, делимся опытом выдающихся врачей, вдохновляющими историями выздоровления&nbsp;- и&nbsp;показываем закулисье создания сервиса и&nbsp;его игровых механик.</p>
+      <p class="cta-sub">Подпишись сейчас - и&nbsp;первым получи доступ в&nbsp;день запуска</p>
 
       <div class="social-row">
         <!-- Telegram -->
@@ -537,7 +1064,7 @@
   </main>
 
   <footer class="footer">
-    <p>© 2026-2027 МедПапка · medpapka.com - информационный органайзер медицинских документов семьи. Не является медицинским изделием, не ставит диагнозы и не заменяет врача.</p>
+    <p>© 2026-2027 МедПапка · medpapka.com - информационный органайзер медицинских документов семьи и трекер полезных привычек. Не является медицинским изделием, не ставит диагнозы и не заменяет врача.</p>
     <p>*Instagram принадлежит компании Meta, признанной экстремистской организацией и запрещённой на территории РФ.</p>
   </footer>
 
