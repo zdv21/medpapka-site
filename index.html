@@ -91,14 +91,14 @@
       position: relative;
       z-index: 1;
       width: 100%;
-      max-width: 740px;
+      max-width: 780px;
       background: var(--card-bg);
       backdrop-filter: blur(22px);
       -webkit-backdrop-filter: blur(22px);
       border: 1.5px solid var(--card-border);
       border-radius: 34px;
       box-shadow: var(--shadow-main);
-      padding: 28px 36px 24px;
+      padding: 30px 36px 26px;
       text-align: center;
     }
 
@@ -418,7 +418,7 @@
     .spoiler-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+      gap: 16px;
     }
 
     .mode-card {
@@ -426,16 +426,16 @@
       flex-direction: column;
       background: #FFFFFF;
       border: 1.5px solid rgba(15, 23, 42, 0.08);
-      border-radius: 22px;
-      padding: 16px 16px 14px;
-      box-shadow: 0 10px 26px -14px rgba(15, 23, 42, 0.14);
+      border-radius: 24px;
+      padding: 18px 18px 16px;
+      box-shadow: 0 12px 28px -14px rgba(15, 23, 42, 0.14);
       position: relative;
       overflow: hidden;
     }
 
     .mode-card.mode-game {
-      background: linear-gradient(160deg, #FFFFFF 0%, #FFF5F7 55%, #F5F3FF 100%);
-      border-color: rgba(225, 29, 72, 0.20);
+      background: linear-gradient(160deg, #FFFFFF 0%, #FFF5F7 52%, #F3F0FF 100%);
+      border-color: rgba(225, 29, 72, 0.22);
     }
 
     .mode-top {
@@ -496,12 +496,603 @@
     }
 
     .mode-desc {
-      font-size: 13.5px;
-      line-height: 1.48;
+      font-size: 13px;
+      line-height: 1.46;
       color: #334155;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
+    }
+
+    /* Authentic Titanium iPhone 16 Pro Preview Frame */
+    .phone-stage {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin: auto 0 14px;
+      padding: 8px 0 6px;
+    }
+
+    .iphone-frame {
+      position: relative;
+      width: 248px;
+      border-radius: 44px;
+      padding: 2.5px;
+      background: linear-gradient(145deg, #94A3B8 0%, #334155 24%, #1E293B 52%, #64748B 82%, #CBD5E1 100%);
+      box-shadow:
+        0 28px 54px -18px rgba(15, 23, 42, 0.42),
+        0 8px 20px -6px rgba(15, 23, 42, 0.22),
+        0 0 0 0.5px rgba(15, 23, 42, 0.25);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .mode-card:hover .iphone-frame {
+      transform: translateY(-4px);
+    }
+
+    /* Authentic iPhone 16 Pro Titanium Side Buttons (Action + Vol Up/Down left, Power right) */
+    .iphone-frame::before {
+      content: '';
+      position: absolute;
+      left: -3px;
+      top: 72px;
+      width: 3px;
+      height: 18px;
+      border-radius: 2px 0 0 2px;
+      background: linear-gradient(180deg, #94A3B8, #475569);
+      box-shadow:
+        0 30px 0 0 #64748B,
+        0 38px 0 0 #64748B,
+        0 66px 0 0 #64748B,
+        0 74px 0 0 #64748B;
+    }
+
+    .iphone-frame::after {
+      content: '';
+      position: absolute;
+      right: -3px;
+      top: 108px;
+      width: 3px;
+      height: 46px;
+      border-radius: 0 2px 2px 0;
+      background: linear-gradient(180deg, #94A3B8, #475569);
+    }
+
+    .iphone-bezel {
+      border-radius: 41.5px;
+      padding: 7px;
+      background: #05070B;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+    }
+
+    .iphone-screen {
+      position: relative;
+      border-radius: 35px;
+      overflow: hidden;
+      height: 458px;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+    }
+
+    .iphone-screen.screen-light {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+      color: #0F172A;
+    }
+
+    .iphone-screen.screen-dark {
+      background:
+        radial-gradient(190px 160px at 50% 35%, rgba(225, 29, 72, 0.20) 0%, rgba(225, 29, 72, 0) 72%),
+        radial-gradient(150px 150px at 85% 16%, rgba(56, 189, 248, 0.16) 0%, rgba(56, 189, 248, 0) 65%),
+        linear-gradient(180deg, #070B14 0%, #111827 100%);
+      color: #F8FAFC;
+    }
+
+    .ios-status {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 16px 5px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .ios-island {
+      width: 64px;
+      height: 17px;
+      border-radius: 999px;
+      background: #000000;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 5px;
+      box-shadow: inset 0 0 0 0.7px rgba(255, 255, 255, 0.10);
+    }
+
+    /* Realistic Front Camera Lens inside Dynamic Island */
+    .ios-island::after {
+      content: '';
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 35% 35%, #38BDF8 0%, #1E3A8A 42%, #020617 75%);
+      box-shadow: inset 0 0 0 1px rgba(148, 163, 184, 0.25);
+    }
+
+    .ios-icons {
+      display: inline-flex;
+      align-items: center;
+      gap: 3.5px;
+    }
+
+    /* Screen 1: Folder App UI */
+    .app-folder-body {
+      padding: 4px 11px 8px;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
       flex: 1;
     }
+
+    .app-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .app-mini-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #0F172A;
+    }
+
+    .app-sos-pill {
+      font-size: 8.5px;
+      font-weight: 800;
+      padding: 2.5px 6.5px;
+      border-radius: 999px;
+      background: #FFF1F2;
+      color: #E11D48;
+      border: 1px solid rgba(225, 29, 72, 0.24);
+    }
+
+    .fam-row {
+      display: flex;
+      gap: 4px;
+    }
+
+    .fam-chip {
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 3.5px 8px;
+      border-radius: 999px;
+      background: #F1F5F9;
+      color: #64748B;
+    }
+
+    .fam-chip.active {
+      background: #0F172A;
+      color: #FFFFFF;
+    }
+
+    .ok-card {
+      background: linear-gradient(145deg, #FFFFFF 0%, #ECFDF5 100%);
+      border: 1px solid rgba(16, 185, 129, 0.28);
+      border-radius: 15px;
+      padding: 9px 10px;
+      box-shadow: 0 6px 14px -10px rgba(16, 185, 129, 0.35);
+    }
+
+    .ok-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+
+    .ok-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: #D1FAE5;
+      border: 1.5px solid #10B981;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .ok-title {
+      font-size: 11.5px;
+      font-weight: 800;
+      color: #065F46;
+      line-height: 1.15;
+    }
+
+    .ok-sub {
+      font-size: 8.5px;
+      color: #047857;
+      opacity: 0.82;
+    }
+
+    .ok-pills {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 4px;
+    }
+
+    .ok-pill {
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 7.7px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #0F172A;
+      background: rgba(255, 255, 255, 0.90);
+      border: 1px solid rgba(16, 185, 129, 0.18);
+      border-radius: 8px;
+      padding: 3.5px 4.5px;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .ok-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 999px;
+      background: #10B981;
+      flex-shrink: 0;
+    }
+
+    .ctrl-box {
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 14px;
+      padding: 8px 9px;
+    }
+
+    .ctrl-label {
+      font-size: 8px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #64748B;
+      margin-bottom: 5px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .ctrl-hint {
+      font-size: 7.5px;
+      font-weight: 600;
+      text-transform: none;
+      letter-spacing: 0;
+      color: #94A3B8;
+    }
+
+    .ctrl-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      padding: 4.5px 0;
+      font-size: 9.5px;
+      font-weight: 600;
+      color: #1E293B;
+    }
+
+    .ctrl-row + .ctrl-row {
+      border-top: 1px solid rgba(15, 23, 42, 0.06);
+    }
+
+    .doc-tag {
+      font-size: 8px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 6px;
+      background: #FFF1F2;
+      color: #BE123C;
+      white-space: nowrap;
+    }
+
+    .doc-tag.muted {
+      background: #F1F5F9;
+      color: #475569;
+    }
+
+    .course-pill {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 13px;
+      padding: 7px 9px;
+      font-size: 9px;
+      font-weight: 700;
+      color: #0F172A;
+    }
+
+    .course-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .course-check {
+      width: 15px;
+      height: 15px;
+      border-radius: 5px;
+      background: #10B981;
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .course-day {
+      font-size: 8px;
+      font-weight: 700;
+      color: #64748B;
+      white-space: nowrap;
+    }
+
+    .app-tabbar {
+      margin-top: auto;
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      padding: 7px 5px 5px;
+      background: rgba(255, 255, 255, 0.94);
+      border-top: 1px solid rgba(15, 23, 42, 0.08);
+      text-align: center;
+    }
+
+    .app-tabbar.tabbar-dark {
+      background: rgba(15, 23, 42, 0.86);
+      border-top: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .tab-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      font-size: 6.4px;
+      font-weight: 700;
+      color: #94A3B8;
+    }
+
+    .tabbar-dark .tab-btn {
+      color: #64748B;
+    }
+
+    .tab-btn.active {
+      color: #E11D48;
+    }
+
+    .tabbar-dark .tab-btn.active {
+      color: #FB7185;
+    }
+
+    .fab-plus {
+      position: absolute;
+      right: 10px;
+      top: -33px;
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: linear-gradient(145deg, #FB7185 0%, #E11D48 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 700;
+      box-shadow: 0 6px 14px -3px rgba(225, 29, 72, 0.55);
+    }
+
+    /* Screen 2: Game App UI (Avatar + 6-Axis Radar on iOS) */
+    .app-game-body {
+      padding: 4px 10px 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .game-hud-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .streak-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(251, 146, 60, 0.16);
+      border: 1px solid rgba(251, 146, 60, 0.35);
+      color: #FDBA74;
+      font-size: 9.5px;
+      font-weight: 800;
+    }
+
+    .lives-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      padding: 3px 7px;
+      border-radius: 999px;
+      background: rgba(225, 29, 72, 0.16);
+      border: 1px solid rgba(251, 113, 133, 0.32);
+      color: #FB7185;
+      font-size: 9px;
+      font-weight: 800;
+    }
+
+    .avatar-radar-wrap {
+      position: relative;
+      height: 216px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 1px 0;
+    }
+
+    .stat-float {
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 1px;
+      padding: 3px 6px 3.5px;
+      border-radius: 10px;
+      background: rgba(15, 23, 42, 0.84);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      line-height: 1.1;
+      white-space: nowrap;
+      backdrop-filter: blur(8px);
+      z-index: 2;
+    }
+
+    .stat-float .sf-name {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      font-size: 6.8px;
+      font-weight: 700;
+      color: #CBD5E1;
+    }
+
+    .stat-float .sf-name i {
+      width: 4.5px;
+      height: 4.5px;
+      border-radius: 999px;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .stat-float .sf-val {
+      font-size: 8.8px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .sf-top { top: 0; left: 50%; transform: translateX(-50%); }
+    .sf-bot { bottom: 0; left: 50%; transform: translateX(-50%); }
+    .sf-tl  { top: 44px; left: -1px; }
+    .sf-tr  { top: 44px; right: -1px; }
+    .sf-bl  { bottom: 44px; left: -1px; }
+    .sf-br  { bottom: 44px; right: -1px; }
+
+    .quest-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 14px;
+      padding: 8px 9px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .quest-title {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.2;
+    }
+
+    .quest-sub {
+      font-size: 8.5px;
+      color: #94A3B8;
+      margin-top: 2px;
+    }
+
+    .quest-play {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      background: linear-gradient(145deg, #FB7185 0%, #E11D48 100%);
+      color: #FFFFFF;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 6px 16px -3px rgba(225, 29, 72, 0.65);
+    }
+
+    .friends-bar {
+      margin-top: auto;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 9px;
+      border-radius: 13px;
+      background: linear-gradient(90deg, rgba(124, 58, 237, 0.24) 0%, rgba(225, 29, 72, 0.18) 100%);
+      border: 1px solid rgba(167, 139, 250, 0.28);
+    }
+
+    .friends-av-stack {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .f-av {
+      width: 19px;
+      height: 19px;
+      border-radius: 999px;
+      border: 1.5px solid #131B2E;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 8.5px;
+      font-weight: 800;
+      color: #FFFFFF;
+    }
+
+    .f-av + .f-av { margin-left: -6px; }
+    .f-av.c1 { background: #E11D48; }
+    .f-av.c2 { background: #3B82F6; }
+    .f-av.c3 { background: #10B981; }
+
+    .friends-txt {
+      font-size: 8.5px;
+      line-height: 1.3;
+      color: #E2E8F0;
+    }
+
+    .friends-txt b {
+      color: #FFFFFF;
+    }
+
+    .home-bar {
+      width: 72px;
+      height: 3.5px;
+      border-radius: 999px;
+      margin: 4px auto 3px;
+      flex-shrink: 0;
+    }
+
+    .screen-light .home-bar { background: rgba(15, 23, 42, 0.18); }
+    .screen-dark .home-bar { background: rgba(255, 255, 255, 0.28); }
 
     .mode-chips {
       display: flex;
@@ -941,10 +1532,10 @@
       </div>
     </section>
 
-    <section class="spoiler-box" aria-label="Спойлер: два режима внутри МедПапки">
+    <section class="spoiler-box" aria-label="Что вас ждёт внутри МедПапки">
       <div class="spoiler-head">
-        <div class="spoiler-kicker">Спойлер · Что мы создаём</div>
-        <h2 class="spoiler-title">Два режима внутри одного приложения</h2>
+        <div class="spoiler-kicker">Два режима в одном приложении</div>
+        <h2 class="spoiler-title">Что вас ждёт</h2>
       </div>
 
       <div class="spoiler-grid">
@@ -960,7 +1551,123 @@
             <span class="mode-pill pill-folder">Старт 3 февраля</span>
           </div>
           <h3 class="mode-name">Режим «Папка»</h3>
-          <p class="mode-desc">Все справки, анализы и&nbsp;лекарства семьи в&nbsp;одном месте: понятная динамика, сверка препаратов по&nbsp;официальным инструкциям, «Лист врача» на&nbsp;1&nbsp;страницу и&nbsp;навигатор льгот и&nbsp;МСЭ (комиссии по&nbsp;инвалидности).</p>
+          <p class="mode-desc">Все справки, анализы и&nbsp;лекарства семьи в&nbsp;одном месте: понятная динамика, сверка препаратов по&nbsp;инструкциям, «Лист врача» на&nbsp;1&nbsp;страницу и&nbsp;навигатор льгот и&nbsp;МСЭ (комиссии по&nbsp;инвалидности).</p>
+
+          <!-- Smartphone Mockup: Folder Mode (iPhone 16 Pro) -->
+          <div class="phone-stage" aria-label="Предпросмотр экрана Режима Папка на iPhone">
+            <div class="iphone-frame">
+              <div class="iphone-bezel">
+                <div class="iphone-screen screen-light">
+                  <div class="ios-status">
+                    <span>9:41</span>
+                    <span class="ios-island" aria-hidden="true"></span>
+                    <span class="ios-icons" aria-hidden="true">
+                      <svg width="11" height="8" viewBox="0 0 12 9" fill="#0F172A"><rect x="0" y="5" width="2" height="4" rx="0.6"/><rect x="3" y="3.5" width="2" height="5.5" rx="0.6"/><rect x="6" y="2" width="2" height="7" rx="0.6"/><rect x="9" y="0" width="2" height="9" rx="0.6"/></svg>
+                      <svg width="10" height="8" viewBox="0 0 14 10" fill="none"><path d="M1 3.3C4.3 0.4 9.7 0.4 13 3.3" stroke="#0F172A" stroke-width="1.5" stroke-linecap="round"/><path d="M3.4 5.9C5.4 4.1 8.6 4.1 10.6 5.9" stroke="#0F172A" stroke-width="1.5" stroke-linecap="round"/><circle cx="7" cy="8.4" r="1.2" fill="#0F172A"/></svg>
+                      <svg width="16" height="8" viewBox="0 0 19 9" fill="none"><rect x="0.6" y="0.6" width="15" height="7.8" rx="2.2" stroke="#0F172A" stroke-width="1.1"/><rect x="2.1" y="2.1" width="11.5" height="4.8" rx="1.1" fill="#0F172A"/><rect x="16.5" y="2.8" width="1.6" height="3.4" rx="0.7" fill="#0F172A"/></svg>
+                    </span>
+                  </div>
+
+                  <div class="app-folder-body">
+                    <div class="app-topbar">
+                      <span class="app-mini-brand">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M3 7.2C3 5.54 4.34 4.2 6 4.2H9.3C10.04 4.2 10.74 4.54 11.2 5.12L12.16 6.32C12.62 6.9 13.32 7.24 14.06 7.24H18C19.66 7.24 21 8.58 21 10.24V16.8C21 18.46 19.66 19.8 18 19.8H6C4.34 19.8 3 18.46 3 16.8V7.2Z" fill="#E11D48"/><path d="M12 16.4C12 16.4 8.25 14.1 8.25 11.45C8.25 10.18 9.22 9.22 10.42 9.22C11.15 9.22 11.73 9.61 12 10.19C12.27 9.61 12.85 9.22 13.58 9.22C14.78 9.22 15.75 10.18 15.75 11.45C15.75 14.1 12 16.4 12 16.4Z" fill="#FFFFFF"/></svg>
+                        МедПапка
+                      </span>
+                      <span class="app-sos-pill">SOS 103</span>
+                    </div>
+
+                    <div class="fam-row">
+                      <span class="fam-chip active">Я</span>
+                      <span class="fam-chip">Мама</span>
+                      <span class="fam-chip">Дочь</span>
+                      <span class="fam-chip">Сын</span>
+                    </div>
+
+                    <div class="ok-card">
+                      <div class="ok-head">
+                        <div class="ok-avatar" aria-hidden="true">
+                          <svg width="26" height="26" viewBox="0 0 36 36" fill="none">
+                            <circle cx="18" cy="14" r="6.2" fill="#FDBA74"/>
+                            <path d="M12.2 13C12.5 8.8 15 6.8 18.2 6.8C21.6 6.8 23.8 8.9 24.1 13C22.4 11.2 19.8 10.5 16.5 11.1C14.6 11.4 13.2 12.2 12.2 13Z" fill="#334155"/>
+                            <circle cx="15.8" cy="13.8" r="0.85" fill="#1E293B"/>
+                            <circle cx="20.2" cy="13.8" r="0.85" fill="#1E293B"/>
+                            <path d="M16 16.5C16.9 17.5 19.1 17.5 20 16.5" stroke="#9A3412" stroke-width="1.15" stroke-linecap="round"/>
+                            <path d="M8.5 32C9.5 25.2 13.2 22.5 18 22.5C22.8 22.5 26.5 25.2 27.5 32H8.5Z" fill="#10B981"/>
+                          </svg>
+                        </div>
+                        <div>
+                          <div class="ok-title">В порядке</div>
+                          <div class="ok-sub">Общая картина · сегодня</div>
+                        </div>
+                      </div>
+                      <div class="ok-pills">
+                        <div class="ok-pill"><span class="ok-dot"></span>Давление 120/80</div>
+                        <div class="ok-pill"><span class="ok-dot"></span>Гемоглобин 146</div>
+                        <div class="ok-pill"><span class="ok-dot"></span>Сахар 4.9</div>
+                        <div class="ok-pill"><span class="ok-dot"></span>Витамин D</div>
+                      </div>
+                    </div>
+
+                    <div class="ctrl-box">
+                      <div class="ctrl-label">
+                        <span>На контроле</span>
+                        <span class="ctrl-hint">только бланком</span>
+                      </div>
+                      <div class="ctrl-row">
+                        <span>УЗИ щитовидной</span>
+                        <span class="doc-tag">Загрузить</span>
+                      </div>
+                      <div class="ctrl-row">
+                        <span>Общий анализ крови</span>
+                        <span class="doc-tag muted">через 12 дн.</span>
+                      </div>
+                      <div class="ctrl-row">
+                        <span>Лист врача · готов</span>
+                        <span class="doc-tag muted">1 стр. PDF</span>
+                      </div>
+                    </div>
+
+                    <div class="course-pill">
+                      <span class="course-left">
+                        <span class="course-check" aria-hidden="true">
+                          <svg width="9" height="9" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5L6.5 12L13 4.8"/></svg>
+                        </span>
+                        <span>Мои курсы · Витамин D</span>
+                      </span>
+                      <span class="course-day">18 / 30 дн.</span>
+                    </div>
+                  </div>
+
+                  <div class="app-tabbar" aria-hidden="true">
+                    <span class="fab-plus">+</span>
+                    <div class="tab-btn active">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                      <span>Общая</span>
+                    </div>
+                    <div class="tab-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M4 6a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Z"/></svg>
+                      <span>Документы</span>
+                    </div>
+                    <div class="tab-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M3 17l5-5 4 4 9-9"/></svg>
+                      <span>Анализы</span>
+                    </div>
+                    <div class="tab-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><rect x="4" y="9" width="16" height="6" rx="3" transform="rotate(-35 12 12)"/></svg>
+                      <span>Курсы</span>
+                    </div>
+                    <div class="tab-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="7" r="3.5"/><path d="M5.5 20a6.5 6.5 0 0 1 13 0"/></svg>
+                      <span>К врачу</span>
+                    </div>
+                  </div>
+                  <div class="home-bar" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="mode-chips">
             <span class="mode-chip">Общая картина</span>
             <span class="mode-chip">Документы врачей</span>
@@ -983,6 +1690,178 @@
           </div>
           <h3 class="mode-name">Режим «Игра»</h3>
           <p class="mode-desc">Привычки для здоровья и&nbsp;интеллекта на&nbsp;базе нейробиологии: абсурдно малые шаги от&nbsp;15-30&nbsp;секунд в&nbsp;день (метод Kaizen), 3&nbsp;жизни, ударный режим, совместная игра с&nbsp;друзьями и&nbsp;знакомыми и&nbsp;взаимная поддержка.</p>
+
+          <!-- Smartphone Mockup: Game Mode (iPhone 16 Pro · Human Avatar + 6-Axis Radar) -->
+          <div class="phone-stage" aria-label="Предпросмотр экрана Режима Игра на iPhone с аватаром и 6-осевым радаром">
+            <div class="iphone-frame">
+              <div class="iphone-bezel">
+                <div class="iphone-screen screen-dark">
+                  <div class="ios-status">
+                    <span>9:41</span>
+                    <span class="ios-island" aria-hidden="true"></span>
+                    <span class="ios-icons" aria-hidden="true">
+                      <svg width="11" height="8" viewBox="0 0 12 9" fill="#F8FAFC"><rect x="0" y="5" width="2" height="4" rx="0.6"/><rect x="3" y="3.5" width="2" height="5.5" rx="0.6"/><rect x="6" y="2" width="2" height="7" rx="0.6"/><rect x="9" y="0" width="2" height="9" rx="0.6"/></svg>
+                      <svg width="10" height="8" viewBox="0 0 14 10" fill="none"><path d="M1 3.3C4.3 0.4 9.7 0.4 13 3.3" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/><path d="M3.4 5.9C5.4 4.1 8.6 4.1 10.6 5.9" stroke="#F8FAFC" stroke-width="1.5" stroke-linecap="round"/><circle cx="7" cy="8.4" r="1.2" fill="#F8FAFC"/></svg>
+                      <svg width="16" height="8" viewBox="0 0 19 9" fill="none"><rect x="0.6" y="0.6" width="15" height="7.8" rx="2.2" stroke="#F8FAFC" stroke-width="1.1"/><rect x="2.1" y="2.1" width="11.5" height="4.8" rx="1.1" fill="#34D399"/><rect x="16.5" y="2.8" width="1.6" height="3.4" rx="0.7" fill="#F8FAFC"/></svg>
+                    </span>
+                  </div>
+
+                  <div class="app-game-body">
+                    <div class="game-hud-top">
+                      <span class="streak-pill">
+                        <svg width="10" height="10" viewBox="0 0 24 24" fill="#FB923C"><path d="M12.7 2.2c.6 3.2-1.2 5.3-2.9 7.1-1.4 1.5-2.8 3-2.8 5.4A5 5 0 0 0 12 19.8a5.3 5.3 0 0 0 5.3-5.3c0-3.3-1.9-5.8-3.3-7.5-.3 1.4-1.1 2.2-1.8 2.5.4-2.1 1.1-4.8.5-7.3Z"/></svg>
+                        14 дн. серия
+                      </span>
+                      <span class="lives-pill" aria-label="3 жизни">
+                        <svg width="9" height="9" viewBox="0 0 24 24" fill="#FB7185"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <svg width="9" height="9" viewBox="0 0 24 24" fill="#FB7185"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        <svg width="9" height="9" viewBox="0 0 24 24" fill="#FB7185"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                      </span>
+                    </div>
+
+                    <!-- Human Avatar + 6-Axis Radar Diagram (Health, Intellect, Habits, Strength, Nutrition, Discipline) -->
+                    <div class="avatar-radar-wrap">
+                      <span class="stat-float sf-top">
+                        <span class="sf-name"><i style="background:#FB7185"></i>Здоровье</span>
+                        <span class="sf-val" style="color:#FB7185">88%</span>
+                      </span>
+                      <span class="stat-float sf-tr">
+                        <span class="sf-name"><i style="background:#38BDF8"></i>Интеллект</span>
+                        <span class="sf-val" style="color:#38BDF8">76%</span>
+                      </span>
+                      <span class="stat-float sf-br">
+                        <span class="sf-name"><i style="background:#34D399"></i>Привычки</span>
+                        <span class="sf-val" style="color:#34D399">91%</span>
+                      </span>
+                      <span class="stat-float sf-bot">
+                        <span class="sf-name"><i style="background:#FB923C"></i>Дисциплина</span>
+                        <span class="sf-val" style="color:#FB923C">85%</span>
+                      </span>
+                      <span class="stat-float sf-bl">
+                        <span class="sf-name"><i style="background:#FBBF24"></i>Питание</span>
+                        <span class="sf-val" style="color:#FBBF24">82%</span>
+                      </span>
+                      <span class="stat-float sf-tl">
+                        <span class="sf-name"><i style="background:#A78BFA"></i>Сила</span>
+                        <span class="sf-val" style="color:#A78BFA">74%</span>
+                      </span>
+
+                      <svg width="150" height="150" viewBox="0 0 180 180" fill="none" aria-hidden="true">
+                        <defs>
+                          <linearGradient id="radarPoly" x1="30" y1="25" x2="150" y2="155" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FB7185" stop-opacity="0.34"/>
+                            <stop offset="50%" stop-color="#818CF8" stop-opacity="0.28"/>
+                            <stop offset="100%" stop-color="#34D399" stop-opacity="0.34"/>
+                          </linearGradient>
+                          <linearGradient id="radarStroke" x1="30" y1="20" x2="150" y2="160" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#FB7185"/>
+                            <stop offset="35%" stop-color="#38BDF8"/>
+                            <stop offset="70%" stop-color="#34D399"/>
+                            <stop offset="100%" stop-color="#FBBF24"/>
+                          </linearGradient>
+                          <linearGradient id="avBg" x1="60" y1="55" x2="120" y2="125" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#1E293B"/>
+                            <stop offset="100%" stop-color="#0F172A"/>
+                          </linearGradient>
+                          <clipPath id="avClip">
+                            <circle cx="90" cy="90" r="28"/>
+                          </clipPath>
+                        </defs>
+
+                        <polygon points="90,16 154.1,53 154.1,127 90,164 25.9,127 25.9,53" stroke="rgba(255,255,255,0.12)" stroke-width="1" fill="rgba(255,255,255,0.02)"/>
+                        <polygon points="90,35 137.6,62.5 137.6,117.5 90,145 42.4,117.5 42.4,62.5" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="2 3" fill="none"/>
+                        <circle cx="90" cy="90" r="74" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+                        <line x1="90" y1="90" x2="90" y2="16" stroke="rgba(251,113,133,0.32)" stroke-width="1"/>
+                        <line x1="90" y1="90" x2="154.1" y2="53" stroke="rgba(56,189,248,0.32)" stroke-width="1"/>
+                        <line x1="90" y1="90" x2="154.1" y2="127" stroke="rgba(52,211,153,0.32)" stroke-width="1"/>
+                        <line x1="90" y1="90" x2="90" y2="164" stroke="rgba(251,146,60,0.32)" stroke-width="1"/>
+                        <line x1="90" y1="90" x2="25.9" y2="127" stroke="rgba(251,191,36,0.32)" stroke-width="1"/>
+                        <line x1="90" y1="90" x2="25.9" y2="53" stroke="rgba(167,139,250,0.32)" stroke-width="1"/>
+
+                        <polygon points="90,24.9 138.7,61.9 148.3,123.7 90,152.9 37.4,120.3 42.5,62.6" fill="url(#radarPoly)" stroke="url(#radarStroke)" stroke-width="2.4" stroke-linejoin="round"/>
+
+                        <circle cx="90" cy="24.9" r="4.2" fill="#FB7185" stroke="#0F172A" stroke-width="1.4"/>
+                        <circle cx="138.7" cy="61.9" r="4.2" fill="#38BDF8" stroke="#0F172A" stroke-width="1.4"/>
+                        <circle cx="148.3" cy="123.7" r="4.2" fill="#34D399" stroke="#0F172A" stroke-width="1.4"/>
+                        <circle cx="90" cy="152.9" r="4.2" fill="#FB923C" stroke="#0F172A" stroke-width="1.4"/>
+                        <circle cx="37.4" cy="120.3" r="4.2" fill="#FBBF24" stroke="#0F172A" stroke-width="1.4"/>
+                        <circle cx="42.5" cy="62.6" r="4.2" fill="#A78BFA" stroke="#0F172A" stroke-width="1.4"/>
+
+                        <circle cx="90" cy="90" r="29.5" fill="url(#avBg)" stroke="rgba(255,255,255,0.28)" stroke-width="1.6"/>
+                        <g clip-path="url(#avClip)">
+                          <circle cx="90" cy="89" r="22" fill="rgba(225,29,72,0.18)"/>
+                          <path d="M67 120C69 105 78 99 90 99C102 99 111 105 113 120H67Z" fill="#E11D48"/>
+                          <path d="M82 100L90 107L98 100" stroke="#FDA4AF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                          <rect x="85.5" y="90" width="9" height="10" rx="4.5" fill="#FDBA74"/>
+                          <circle cx="90" cy="82.5" r="12" fill="#FED7AA"/>
+                          <circle cx="78" cy="83" r="2.2" fill="#FDBA74"/>
+                          <circle cx="102" cy="83" r="2.2" fill="#FDBA74"/>
+                          <path d="M77.8 81C78.2 72.8 83.4 69 90.4 69C97.4 69 102 73.2 102.2 81C99.8 77.2 95.3 75.4 89.6 75.8C84.2 76.2 80.4 78.1 77.8 81Z" fill="#1E293B"/>
+                          <circle cx="85.8" cy="82.4" r="1.4" fill="#0F172A"/>
+                          <circle cx="94.2" cy="82.4" r="1.4" fill="#0F172A"/>
+                          <circle cx="86.3" cy="81.9" r="0.45" fill="#FFFFFF"/>
+                          <circle cx="94.7" cy="81.9" r="0.45" fill="#FFFFFF"/>
+                          <path d="M86 87.5C87.6 89.6 92.4 89.6 94 87.5" stroke="#9A3412" stroke-width="1.6" stroke-linecap="round"/>
+                          <ellipse cx="82.5" cy="85.6" rx="2" ry="1" fill="rgba(244,63,94,0.28)"/>
+                          <ellipse cx="97.5" cy="85.6" rx="2" ry="1" fill="rgba(244,63,94,0.28)"/>
+                        </g>
+
+                        <rect x="73" y="112" width="34" height="13" rx="6.5" fill="#0F172A" stroke="#34D399" stroke-width="1.2"/>
+                        <text x="90" y="121" text-anchor="middle" fill="#6EE7B7" font-family="-apple-system, Arial, sans-serif" font-size="7.5" font-weight="800">УР. 7</text>
+                      </svg>
+                    </div>
+
+                    <!-- Today's 30-sec Kaizen Micro-Step -->
+                    <div class="quest-card">
+                      <div>
+                        <div class="quest-title">Зарядка · 30 сек</div>
+                        <div class="quest-sub">Шаг дня · обходим лень легко</div>
+                      </div>
+                      <span class="quest-play" aria-hidden="true">
+                        <svg width="11" height="12" viewBox="0 0 12 14" fill="currentColor"><path d="M1.5 1.4L10.8 7L1.5 12.6V1.4Z"/></svg>
+                      </span>
+                    </div>
+
+                    <!-- Multiplayer Friends & Acquaintances Live Bar -->
+                    <div class="friends-bar">
+                      <div class="friends-av-stack" aria-hidden="true">
+                        <span class="f-av c1">А</span>
+                        <span class="f-av c2">М</span>
+                        <span class="f-av c3">Д</span>
+                      </div>
+                      <div class="friends-txt"><b>Аня и Макс</b> уже сделали шаг сегодня · поддержи их!</div>
+                    </div>
+                  </div>
+
+                  <div class="app-tabbar tabbar-dark" aria-hidden="true">
+                    <div class="tab-btn active">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><polygon points="12 2 19 6 19 18 12 22 5 18 5 6"/></svg>
+                      <span>Герой</span>
+                    </div>
+                    <div class="tab-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+                      <span>Шаги</span>
+                    </div>
+                    <div class="tab-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="9" cy="8" r="3"/><circle cx="16.5" cy="9.5" r="2.5"/><path d="M3.5 20a5.5 5.5 0 0 1 11 0"/><path d="M14.5 20a4 4 0 0 1 6 0"/></svg>
+                      <span>Друзья</span>
+                    </div>
+                    <div class="tab-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M12.7 2.2c.6 3.2-1.2 5.3-2.9 7.1-1.4 1.5-2.8 3-2.8 5.4A5 5 0 0 0 12 19.8a5.3 5.3 0 0 0 5.3-5.3c0-3.3-1.9-5.8-3.3-7.5"/></svg>
+                      <span>Серия</span>
+                    </div>
+                    <div class="tab-btn">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M4 6a2 2 0 0 1 2-2h4l2 2h6a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6Z"/></svg>
+                      <span>Папка</span>
+                    </div>
+                  </div>
+                  <div class="home-bar" aria-hidden="true"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="mode-chips">
             <span class="mode-chip">От 15&nbsp;сек / день</span>
             <span class="mode-chip">
