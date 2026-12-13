@@ -1159,8 +1159,8 @@
 
     .social-row {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 14px;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
     }
 
     .social-btn {
@@ -1208,6 +1208,11 @@
     .icon-vk {
       background: linear-gradient(145deg, #1E88FF 0%, #0077FF 60%, #005CE6 100%);
       box-shadow: 0 12px 24px -8px rgba(0, 119, 255, 0.45);
+    }
+
+    .icon-dzen {
+      background: linear-gradient(145deg, #27272A 0%, #111827 58%, #09090B 100%);
+      box-shadow: 0 12px 24px -8px rgba(15, 23, 42, 0.42);
     }
 
     .icon-max {
@@ -1382,13 +1387,18 @@
       }
       .social-row {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(6, 1fr);
         gap: 10px;
       }
       .social-btn {
+        grid-column: span 2;
         min-width: 0;
-        padding: 13px 10px;
+        padding: 13px 8px;
         border-radius: 18px;
+      }
+      .social-btn:nth-child(4),
+      .social-btn:nth-child(5) {
+        grid-column: span 3;
       }
       .icon-circle {
         width: 50px;
@@ -1904,6 +1914,16 @@
           <span class="social-name">ВКонтакте</span>
         </a>
 
+        <!-- Яндекс Дзен -->
+        <a class="social-btn" href="https://dzen.ru/id/6b1c4708fd5d5752294ca184" target="_blank" rel="noopener noreferrer" aria-label="Подписаться на МедПапку в Дзене">
+          <span class="icon-circle icon-dzen">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 1.8C12 8.2 8.2 12 1.8 12C8.2 12 12 15.8 12 22.2C12 15.8 15.8 12 22.2 12C15.8 12 12 8.2 12 1.8Z"/>
+            </svg>
+          </span>
+          <span class="social-name">Дзен</span>
+        </a>
+
         <!-- Мессенджер MAX -->
         <a class="social-btn" href="https://max.ru/join/Mh-ZT_U6XW9sTavFLtIyeI39V2GKMNJKJmYf1d5oOvY" target="_blank" rel="noopener noreferrer" aria-label="Подписаться на МедПапку в MAX">
           <span class="icon-circle icon-max">
@@ -1937,6 +1957,10 @@
         <a class="founder-chip" href="https://www.youtube.com/@zaichkovskiy_life" target="_blank" rel="noopener noreferrer">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="#FF0033" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
           YouTube
+        </a>
+        <a class="founder-chip" href="https://dzen.ru/id/6b1c31f6a372f7259e96f114" target="_blank" rel="noopener noreferrer">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="#111827" aria-hidden="true"><path d="M12 1.8C12 8.2 8.2 12 1.8 12C8.2 12 12 15.8 12 22.2C12 15.8 15.8 12 22.2 12C15.8 12 12 8.2 12 1.8Z"/></svg>
+          Дзен
         </a>
       </div>
     </section>
